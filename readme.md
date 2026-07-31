@@ -1,4 +1,4 @@
-# 🛡️ Mohamemd Kaif's Cyber Security Terminal Wargame
+# 🛡️ Mohammed Kaif's Cyber Security Terminal Wargame
 
 An interactive, text-based, Python terminal game simulating real-world SRE (Site Reliability Engineering) security and operations. 
 
@@ -7,4 +7,4 @@ Players act as on-call infrastructure engineers, executing routing configuration
 ## 🎮 How to Play:
 Launch the game directly from your terminal using:
 ```bash
-python3 wargame.py
+python3 mk_wargame.py
